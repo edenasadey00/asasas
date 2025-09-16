@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">adi</string>
+    <string name="exit">Exit</string>
+    <string name="logout">Logout</string>
+    <string name="dash">Dash</string>
+    <string name="login">Login</string>
+    <string name="ddash">Dash</string>
+    <string name="cancel">can</string>
+    <string name="cancelg">Cancel</string>
+</resources>
